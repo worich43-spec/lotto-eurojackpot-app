@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f4c5c" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Lotto 6aus49 &amp; Eurojackpot – Quad-Solver</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --border: #dce3ec;
+      --text: #16202a;
+      --muted: #5a6a7b;
+      --shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: linear-gradient(135deg, #0d3b4c 0%, #1f3a5f 60%, #7c4a03 100%);
+      color: #fff;
+      padding: 26px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 1.5rem; }
+    header p { margin: 6px 0 0; font-size: 0.92rem; opacity: 0.88; }
+    main {
+      max-width: 860px;
+      width: 100%;
+      margin: 28px auto;
+      padding: 0 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+    a.app-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-decoration: none;
+      color: inherit;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+    a.app-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.12);
+    }
+    a.app-card.ej:hover { border-color: #b45309; }
+    a.app-card.l6:hover { border-color: #0f4c5c; }
+    .tag {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .tag.ej { background: #fef3c7; color: #92400e; }
+    .tag.l6 { background: #dbeafe; color: #1e3a8a; }
+    h2 { margin: 0 0 8px; font-size: 1.25rem; }
+    p.desc { margin: 0 0 16px; color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 16px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: #fff;
+    }
+    .cta.ej { background: #1f3a5f; }
+    .cta.l6 { background: #0f4c5c; }
+    footer {
+      margin-top: auto;
+      text-align: center;
+      padding: 18px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Lotto 6aus49 &amp; Eurojackpot</h1>
+    <p>Quad-Solver Web-Apps (Real-Spektrum · Klassik · Covering · DPP &amp; Spieltheorie) mit Online-Sync &amp; Audit</p>
+  </header>
+
+  <main>
+    <a class="app-card ej" href="./eurojackpot.html">
+      <div>
+        <span class="tag ej">5 aus 50 + 2 aus 12 · Di. / Fr.</span>
+        <h2>Eurojackpot (v1)</h2>
+        <p class="desc">
+          Startet direkt mit <strong>Real-Spektrum</strong> (ohne Fix-Felder). Alle 4 Modi, bei 6 Feldern jede Eurozahl 1–12 exakt 1× nach Regelwerk, Online-Sync, GK 1–12 Audit &amp; 1.016 Ziehungen.
+        </p>
+      </div>
+      <span class="cta ej">Eurojackpot öffnen →</span>
+    </a>
+
+    <a class="app-card l6" href="./lotto.html">
+      <div>
+        <span class="tag l6">6 aus 49 + SZ · Mi. / Sa.</span>
+        <h2>Lotto 6aus49 (v7)</h2>
+        <p class="desc">
+          <strong>Klassik V8.7</strong>, <strong>V8.8 Real-Spektrum</strong>, <strong>V9 Covering</strong> &amp; <strong>V10 DPP</strong>, optionale Fix-Felder 1 &amp; 2, Online-Sync, GK 1–9 Audit &amp; 5.073 Ziehungen.
+        </p>
+      </div>
+      <span class="cta l6">Lotto 6aus49 öffnen →</span>
+    </a>
+  </main>
+
+  <footer>
+    Tipp für Android: Im Browser-Menü (⋮) auf <strong>„Zum Startbildschirm hinzufügen“</strong> tippen.
+  </footer>
+</body>
+</html>
